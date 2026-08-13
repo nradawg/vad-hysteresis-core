@@ -1,0 +1,25 @@
+{
+  "name": "vad-hysteresis-core",
+  "version": "0.1.0",
+  "description": "Energy VAD with attack and release hysteresis. Speech boundaries that do not move when the caller rechunks the PCM, and ends that report the last frame that actually held speech instead of the hangover expiry.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["vad", "voice-activity-detection", "audio", "pcm", "speech", "hysteresis", "dsp"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nradawg/vad-hysteresis-core.git"
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
